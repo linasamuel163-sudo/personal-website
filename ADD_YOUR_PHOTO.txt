@@ -1,0 +1,2 @@
+When you send your profile photo, save the image in this same folder and name it exactly: profile.jpg
+The website will display it automatically. Until then, the initials LS will appear in the photo area.
